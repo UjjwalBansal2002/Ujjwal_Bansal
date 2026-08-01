@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ujjwal Bansal — Android Developer</title>
+<meta name="description" content="Ujjwal Bansal, Android Developer. Kotlin, MVVM, Firebase, REST APIs. Building production apps with payment, wallet and matchmaking systems." />
+<link rel="icon" type="image/png" href="portfolio.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<header class="header" id="header">
+  <a href="#home" class="brand">
+    <span class="brand-mark">UB</span>
+    <span class="brand-caret">_</span>
+  </a>
+
+  <nav class="navbar" id="navbar">
+    <a href="#home" data-nav>home</a>
+    <a href="#about" data-nav>about</a>
+    <a href="#experience" data-nav>experience</a>
+    <a href="#projects" data-nav>projects</a>
+    <a href="#skills" data-nav>skills</a>
+    <a href="#contact" data-nav>contact</a>
+  </nav>
+
+  <a class="header-cta" href="mailto:bansalujjwal2002@gmail.com">say hello</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">~/android-developer</p>
+      <h1>Kotlin-first Android<br>development, built to<br><span class="accent">survive production.</span></h1>
+      <p class="hero-lede">
+        I'm Ujjwal Bansal. I build and maintain Android applications that handle real payments,
+        real wallets, and real users — currently shipping production features at
+        <strong>AppSquadz Software</strong>, Noida.
+      </p>
+
+      <div class="hero-actions">
+        <a href="mailto:bansalujjwal2002@gmail.com" class="btn btn-primary">Hire me</a>
+        <a href="https://wa.me/918445973574" target="_blank" rel="noopener" class="btn btn-ghost">Let's talk</a>
+        <a href="https://github.com/UjjwalBansal2002" target="_blank" rel="noopener" class="btn btn-text">View GitHub &rarr;</a>
+      </div>
+
+      <div class="hero-meta">
+        <span>Noida, India</span>
+        <span class="dot">&middot;</span>
+        <span>Open to Android roles</span>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+
+          <div class="view view-1 is-active">
+            <div class="view-topbar">Wallet</div>
+            <div class="wallet-card">
+              <p class="wallet-label">Available balance</p>
+              <p class="wallet-amount">&#8377;12,480.00</p>
+              <div class="wallet-row"><span></span><span></span></div>
+            </div>
+            <div class="row-item"><span class="chip chip-a"></span><div class="lines"><i></i><i class="short"></i></div></div>
+            <div class="row-item"><span class="chip chip-b"></span><div class="lines"><i></i><i class="short"></i></div></div>
+          </div>
+
+          <div class="view view-2">
+            <div class="view-topbar">Matches</div>
+            <div class="match-card">
+              <div class="match-avatar"></div>
+              <div class="lines"><i></i><i class="short"></i></div>
+              <div class="match-score">92%</div>
+            </div>
+            <div class="match-card">
+              <div class="match-avatar alt"></div>
+              <div class="lines"><i></i><i class="short"></i></div>
+              <div class="match-score">87%</div>
+            </div>
+          </div>
+
+          <div class="view view-3">
+            <div class="view-topbar">New request</div>
+            <div class="sheet">
+              <span class="sheet-handle"></span>
+              <div class="field"></div>
+              <div class="field short"></div>
+              <div class="field-btn"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <p class="phone-caption"><span id="renderLabel">rendering: WalletScreen.kt</span><span class="cursor">&#9611;</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="section-head">
+    <p class="eyebrow">~/about</p>
+    <h2>What I actually do all day</h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-photo">
+      <img src="profile.jpg" alt="Ujjwal Bansal" width="600" height="600" loading="lazy" />
+    </div>
+    <div class="about-copy">
+      <p>
+        I'm an Android developer working primarily in <strong>Kotlin</strong>, building production apps
+        on <strong>MVVM architecture</strong> with Data Binding and modular design. Most of my day is
+        split between shipping new features and diagnosing the things that break in the wild —
+        crashes, Gradle build failures, manifest conflicts, Play Store rejections.
+      </p>
+      <p>
+        I've worked across multi-role enterprise apps and consumer platforms with live payment,
+        wallet, and subscription systems, integrating REST APIs, Firebase Analytics, Meta SDK,
+        and third-party tools like Google Maps, Digio, and Glide along the way.
+      </p>
+      <p>
+        I care more about apps that hold up after release than apps that just demo well.
+      </p>
+
+      <div class="about-stack">
+        <span>Kotlin</span><span>MVVM</span><span>Firebase</span><span>Retrofit</span><span>Git</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="experience" id="experience">
+  <div class="section-head">
+    <p class="eyebrow">~/experience</p>
+    <h2>Where I've built things</h2>
+  </div>
+
+  <div class="exp-entry">
+    <div class="exp-side">
+      <p class="exp-dates">Nov 2025 &mdash; Present</p>
+      <p class="exp-location">Noida, India</p>
+    </div>
+    <div class="exp-main">
+      <h3>Android Developer <span>&middot; AppSquadz Software Pvt. Ltd.</span></h3>
+      <ul>
+        <li>Build and maintain production Android apps using Kotlin, MVVM, and Data Binding across a multi-role platform serving Vendor, Employee, and Third-Party users.</li>
+        <li>Integrate REST APIs powering authentication, wallets, subscriptions, matchmaking, and transactions.</li>
+        <li>Implement Firebase Analytics and Meta SDK event tracking across activation, registration, and purchase funnels.</li>
+        <li>Diagnose and resolve production issues: crashes, Gradle build failures, manifest conflicts, and Play Store release blockers.</li>
+        <li>Build reusable UI components — RecyclerViews, BottomSheets, dynamic forms, custom dialogs — shared across app modules.</li>
+        <li>Integrate third-party SDKs including Firebase, Meta SDK, Google Maps, Digio, Glide, and Image Cropper.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="projects" id="projects">
+  <div class="section-head">
+    <p class="eyebrow">~/projects</p>
+    <h2>Things I've shipped</h2>
+  </div>
+
+  <div class="project-grid">
+    <article class="project-card">
+      <p class="project-tag">Enterprise platform</p>
+      <h3>Multi-Role Enterprise Application</h3>
+      <p>
+        Vendor, Employee, and Third-Party modules built on a shared modular architecture —
+        new roles slot in without duplicating core logic. Authentication, dynamic form rendering,
+        and searchable BottomSheet components used across every module.
+      </p>
+      <ul class="project-tech">
+        <li>Kotlin</li><li>MVVM</li><li>Modular architecture</li><li>REST APIs</li>
+      </ul>
+    </article>
+
+    <article class="project-card">
+      <p class="project-tag">Consumer app</p>
+      <h3>Astrology Platform</h3>
+      <p>
+        Matchmaking, wallet, subscriptions, and birth-analysis features for a live consumer product.
+        Firebase Analytics and Meta SDK integrated end-to-end to track engagement and purchase
+        events across the funnel.
+      </p>
+      <ul class="project-tech">
+        <li>Kotlin</li><li>Firebase Analytics</li><li>Meta SDK</li><li>Payments</li>
+      </ul>
+    </article>
+  </div>
+
+  <a class="project-more" href="https://github.com/UjjwalBansal2002" target="_blank" rel="noopener">
+    More on GitHub &rarr;
+  </a>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="skills" id="skills">
+  <div class="section-head">
+    <p class="eyebrow">~/skills</p>
+    <h2>Stack</h2>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-group">
+      <h3>Languages</h3>
+      <div class="tag-row"><span>Kotlin</span><span>Java</span></div>
+    </div>
+    <div class="skill-group">
+      <h3>Android</h3>
+      <div class="tag-row"><span>Android SDK</span><span>XML</span><span>Activities</span><span>Fragments</span><span>RecyclerView</span><span>Material Components</span></div>
+    </div>
+    <div class="skill-group">
+      <h3>Architecture</h3>
+      <div class="tag-row"><span>MVVM</span><span>Repository Pattern</span><span>Data Binding</span><span>View Binding</span><span>Modular Architecture</span></div>
+    </div>
+    <div class="skill-group">
+      <h3>Networking</h3>
+      <div class="tag-row"><span>REST APIs</span><span>Retrofit</span><span>OkHttp</span><span>Gson</span><span>JSON Parsing</span></div>
+    </div>
+    <div class="skill-group">
+      <h3>Firebase &amp; SDKs</h3>
+      <div class="tag-row"><span>Firebase Analytics</span><span>DebugView</span><span>Meta SDK</span><span>Google Maps</span><span>Digio</span><span>Glide</span></div>
+    </div>
+    <div class="skill-group">
+      <h3>Tools</h3>
+      <div class="tag-row"><span>Android Studio</span><span>Git</span><span>GitHub</span><span>Gradle</span><span>ADB</span><span>Postman</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="education" id="education">
+  <div class="section-head">
+    <p class="eyebrow">~/education</p>
+    <h2>Background</h2>
+  </div>
+  <div class="edu-row">
+    <div class="edu-item">
+      <p class="edu-dates">2023 &mdash; 2025</p>
+      <h3>MCA</h3>
+      <p class="edu-school">ABES Engineering College</p>
+    </div>
+    <div class="edu-item">
+      <p class="edu-dates">2020 &mdash; 2023</p>
+      <h3>B.Sc.</h3>
+      <p class="edu-school">CCS University</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="section-head">
+    <p class="eyebrow">~/contact</p>
+    <h2>Let's build something</h2>
+    <p class="contact-lede">Hiring for an Android role, or want to talk shop? I read every message.</p>
+  </div>
+
+  <div class="contact-grid">
+    <form id="contactForm" class="contact-form" novalidate>
+      <div class="field-row">
+        <div class="field-wrap">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="field-wrap">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+        </div>
+      </div>
+      <div class="field-wrap">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required />
+      </div>
+      <div class="field-wrap">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" id="submitBtn">Send message</button>
+    </form>
+
+    <div class="contact-direct">
+      <a href="mailto:bansalujjwal2002@gmail.com">
+        <span class="contact-label">Email</span>
+        <span>bansalujjwal2002@gmail.com</span>
+      </a>
+      <a href="tel:+918445973574">
+        <span class="contact-label">Phone</span>
+        <span>+91 84459 73574</span>
+      </a>
+      <a href="https://www.linkedin.com/in/ujjwalbansal1810" target="_blank" rel="noopener">
+        <span class="contact-label">LinkedIn</span>
+        <span>/in/ujjwalbansal1810</span>
+      </a>
+      <a href="https://github.com/UjjwalBansal2002" target="_blank" rel="noopener">
+        <span class="contact-label">GitHub</span>
+        <span>/UjjwalBansal2002</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Ujjwal Bansal.</p>
+  <a href="#home" class="footer-top">&uarr; back to top</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

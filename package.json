@@ -1,0 +1,19 @@
+{
+  "name": "ujjwal-bansal-portfolio",
+  "version": "2.0.0",
+  "description": "Personal portfolio site for Ujjwal Bansal, Android Developer.",
+  "main": "app.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "nodemailer": "^6.9.13"
+  },
+  "author": "Ujjwal Bansal",
+  "license": "ISC"
+}
